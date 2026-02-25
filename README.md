@@ -176,15 +176,7 @@ The application is fully responsive with:
 See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 ## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👨‍💻 Team
-
-- **Project Lead**: [Your Name]
-- **Backend Developer**: [Team Member]
-- **Frontend Developer**: [Team Member]
-- **UI/UX Designer**: [Team Member]
+This project is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 
 ## 📞 Support
 
